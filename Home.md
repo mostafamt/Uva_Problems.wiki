@@ -5,8 +5,8 @@ perform a special DFS .
 you must use a vector to store cycle vertices lengths , otherwise you getting TLE .
 
 ## Uva 12356
-note that : 
-1) you can use array instead if LinkedList(very slow) .<br>
+note that : <br>
+            1) you can use array instead if LinkedList(very slow) .<br>
             2) in this problem , queries not intersected , this mean won't give you [1,3]and[2,5]<br>
             3) right of L-1 = right of R<br>
             4) left of R+1  = left of R <br>
