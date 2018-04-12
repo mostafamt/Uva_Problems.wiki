@@ -13,3 +13,8 @@ note that : <br>
 ![](https://github.com/mostafamt/MyRepo/blob/master/bitmap1.png)
 
  
+# Favourite Problems<br>
+
+| id  | category |
+| ------------- | ------------- |
+| uva12356  | Data Structure - Array  |
