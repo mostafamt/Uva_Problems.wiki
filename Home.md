@@ -40,4 +40,5 @@ note that : <br>
 
 | id  | category |
 | ------------- | ------------- |
-| uva12356  | Data Structure - Array  |
+| 12356 - Army Buddies  | Data Structure - Array  |
+| 10258 - Contest Scoreboard  | multifield-Sorting  |
