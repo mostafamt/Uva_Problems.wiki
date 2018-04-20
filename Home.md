@@ -1,6 +1,6 @@
 Welcome to the Uva_Problems wiki!
 
-## CP :+1: C++ vs Java
+## CP : C++ vs Java
 
 
 ## Uva 12442
