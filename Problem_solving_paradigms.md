@@ -14,4 +14,25 @@ in mix ascending and descending : you need max difference , can be > 0 , so you 
 ### solution link 
 [ https://github.com/mostafamt/Uva_Problems/blob/master/uva11078.cpp ](https://github.com/mostafamt/Uva_Problems/blob/master/uva11078.cpp)
 
+***
+
+
+## UVa 11565 - Simple Equations
+**Difficulty** : Medium <br>
+In this problem you can drive the boundaries for x , y and z from the third equation .<br>
+x^2 + y^2 + z^2 = C <br>
+you can assume that : x is the greatest and y = z = 0 , then <br>
+x^2 = C , x^2 = the greatest value for C = 10000 , then <br>
+x = sqrt(10000) = 100 . so you can iterate from -100 to 100 . <br>
+although you can drive a bit faster algorithm <br>
+from the second equation : x * y * c = B . <br>
+you can assume that : x = y = z , then x*x*x = B , then X^3 = B .<br>
+x = sqrt3(B) , x = sqrt(10000) = 22 .<br>
+but note that you can't iterate form -22 to 22 . why ? <br>
+because it is the greatest value if x = y = z , but this not exist .<br>
+you can say that : only the greatest value from the three values x , y and z must to be smaller than or equal 22 . <br> 
+so you can choose one value from x , y and z and give it [-22,...,22] . but note that : you need the smaller value <br>
+first , so we can put it first .<br>
+### solution link 
+[https://github.com/mostafamt/Uva_Problems/blob/master/uva11565.cpp](https://github.com/mostafamt/Uva_Problems/blob/master/uva11565.cpp)
  
