@@ -36,3 +36,9 @@ first , so we can put it first .<br>
 ### solution link 
 [https://github.com/mostafamt/Uva_Problems/blob/master/uva11565.cpp](https://github.com/mostafamt/Uva_Problems/blob/master/uva11565.cpp)
  
+***
+## Uva 11742 - Social Constraints
+**Difficulty** : Easy <br>
+c++ algorithm contains next_permutaion() method , with this method ,life is good and the problem is super easy.<br>
+without this method you can spend more than hour to solve this problem any may be you can't solve it .<br>
+so c++ STL is a big deal . it makes problem solving easier by its methods and tricks .<br>
