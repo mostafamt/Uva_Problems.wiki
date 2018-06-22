@@ -20,13 +20,6 @@ too there is python in the 3rd place . kotlin has been added recently to ACM . i
 5. Intellij and netbeans is a very customizable like you can save a template and gives it a shortcut . it minimize your coding time efficiently . may be that because java has a long syntax .
 6. its input and output are tedious . need to long syntax . Scanner is a very slow and BufferdReader has a long code . Actyally , you can customize your BuferedReader to be minimum . you can implement your class that uses BufferdReader class like all java competitor do .
 7. has a very powerful editors like Intellij and Netbeans .
-   
-
-## Uva 12442
-there is a trick . 
-perform a special DFS . 
-you must use a vector to store cycle vertices lengths , otherwise you getting TLE .
-
 
  
 # Favourite Problems<br>
