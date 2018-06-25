@@ -1,4 +1,9 @@
 # Uva 10137 The Trip
+### Lessons learned 
+1. Integer numbers more precise than floating point numbers .  
+2. Use integer numbers as you can can especially in those problems that require more precision.
+
+### Explanation 
 I needed 3 submissions to pass this problem . you must be very precise with this problem .<br>
 firstly , you should know that you are allowed in a range 1 cent = 1/100 dollar as a difference between<br>
 each two members in the group .<br><br>
