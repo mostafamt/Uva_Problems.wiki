@@ -2,7 +2,7 @@
 **Difficulty** : Hard <br>
 from the first sight for this problem you can say let's code two nested loop and compare all pairs , but this solution will get TLE ( Time Limit Exceeded ) , so you will need a faster algorithm .<br>
 ### so what is the faster algorithm ? 
-by some thinking , you can or not proof that max difference = max element - x . <br>
+by some thinking , you can proof that max difference = max element - x . <br>
 In this case you can loop for value x only that make difference as max as possible .<br>
 **note that** : max element is max for its left elements only , not for all test case inputs .<br> 
 you will go from right to left and keep max as a maximum , so max is max for its left values .<br>
@@ -42,3 +42,28 @@ first , so we can put it first .<br>
 c++ algorithm contains next_permutaion() method , with this method ,life is good and the problem is super easy.<br>
 without this method you can spend more than hour to solve this problem any may be you can't solve it .<br>
 so c++ STL is a big deal . it makes problem solving easier by its methods and tricks .<br>
+
+***
+## 11413 Fill the Containers
+**Difficulty** : Medium <br>
+<br>
+### LESSONS LEARNED : <br>
+* some binary search tricks .<br>
+* you have to be precise when dealing with binary search boundaries such : low-1 , high+1 .<br>
+* use binary search as much as you can . it's a very efficient algorithm .<br>
+### EXPLANATION 
+you can think about this problem that you can enumerate all possible solution such that you can divide the <br>
+sequence m sections . it's complexity o(n) = C(n,m) i.e : C(1000,20) = 10^41 ."يا ستار" :-( . <br>
+it's outside thinking .<br>  
+you can rethink maybe with other algorithm , you can ask yourself this question<br>
+what if divide the sequence such that no sequence contains more than x . then we implement binary search<br>
+to search for this x value such that : x <= m && x-1 > m || x == low . <br>
+"it 's obvious that if the max capacity 'x' is decreased , the number of containers will be increased 'm' "<br>
+**very important note** : you can't search for low-1 , so it's outside boundaries , if you are still confused ,  <br>
+be patient , the code will clarify this idea .<br>
+also you can implement binary search to tell you how many containers we will have if the max capacity of container<br>
+will not increased than y . you can create accumulate these values in array , this will help you in binary search .<br>
+these not all . fight with with code and debugging . happy fighting :-)
+### CODE 
+[https://github.com/mostafamt/Uva_Problems/blob/master/uva11413.cpp](https://github.com/mostafamt/Uva_Problems/blob/master/uva11413.cpp)
+    
