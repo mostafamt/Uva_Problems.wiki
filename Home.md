@@ -30,3 +30,4 @@ also there is python in the 3rd place . kotlin has been added recently to ACM . 
 | 10258 - Contest Scoreboard  | multifield-Sorting  |
 | 11988 - Broken Keyboard   | LinkedList  |
 | 409 - Excuses, Excuses!   | Regex  |
+| 10233 - Dermuba Triangle | Trigonometry |
