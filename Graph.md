@@ -4,6 +4,8 @@ perform a special DFS .
 you must use a vector to store cycle vertices lengths , otherwise you getting TLE .<br>
 
 ## Uva 104
+**Difficulty** : hard (challenge) <br>
+**Tags** : _Graph , Floyd-Warshal , complete Graph , stack_ . <br>
 
 This problem is a varient of Floyd-Warshall 's algorithm .
 
